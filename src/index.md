@@ -12,18 +12,18 @@ hero:
     alt: Banner
   actions:
     - theme: brand
-      text: Markdown Examples
-      link: /markdown-examples
-    - theme: alt
-      text: API Examples
-      link: /api-examples
+      text: Examples
+      link: /examples/
 
 features:
-  - title: Feature A
-    details: Lorem ipsum dolor sit amet, consectetur adipiscing elit
-  - title: Feature B
-    details: Lorem ipsum dolor sit amet, consectetur adipiscing elit
-  - title: Feature C
-    details: Lorem ipsum dolor sit amet, consectetur adipiscing elit
+  - title: Coding
+    details: Coding-related knowledge and implementation notes
+    link: /coding/
+  - title: Operation
+    details: Operation-related knowledge and runbook references
+    link: /operation/
+  - title: Design
+    details: Design-related knowledge and guidelines
+    link: /design/
 ---
 
