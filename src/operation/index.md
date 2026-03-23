@@ -9,3 +9,5 @@ This section stores operation-related knowledge.
 - Environment setup and operational checklists
 
 Start with [Domain Notes](/operation/domain).
+
+Store Git workflows in [Git](/operation/git).
